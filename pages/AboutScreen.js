@@ -22,6 +22,8 @@ export default function AboutScreen() {
       if (response.ok) {
         const data = await response.json();
         setMahasiswa(data);
+      } else {
+        Alert.alert('Info', 'Data mahasiswa belum terdaftar di server.');
       }
     } catch (error) {
       console.error(error);
