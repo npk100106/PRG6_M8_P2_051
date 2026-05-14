@@ -17,7 +17,7 @@ export default function HistoryScreen({ navigation }) {
   const [page, setPage] = useState(0);
   const [isLastPage, setIsLastPage] = useState(false);
 
-  const BASE_URL = "http://192.168.1.29:8080/api/presensi";
+ const BASE_URL = "http://192.168.50.62:8080/api/presensi";
 
   const fetchAttendanceData = async (targetPage = 0) => {
     if (isLoading || (isLastPage && targetPage !== 0)) return;
