@@ -6,32 +6,22 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
-    },
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
+      "package": "com.attendanceapp",
+      "googleServicesFile": "./pages/P9_2_Notification/google-services.json",
+      "edgeToEdgeEnabled": true
     },
     "plugins": [
       [
-        "expo-camera",
+        "@react-native-firebase/app",
         {
-          "cameraPermission": "Allow AttendanceApp to access your camera."
+          "android": {
+            "googleServicesFile": "./pages/P9_2_Notification/google-services.json"
+          }
         }
-      ]
+      ],
+      "@react-native-firebase/messaging",
+      "expo-status-bar"
     ]
   }
 }

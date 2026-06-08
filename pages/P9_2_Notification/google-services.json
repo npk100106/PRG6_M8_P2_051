@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "1013200236260",
+    "project_id": "remindernotificationapp-358c3",
+    "storage_bucket": "remindernotificationapp-358c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1013200236260:android:1336d41a34035d198c86f1",
+        "android_client_info": {
+          "package_name": "com.attendanceapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo3TxGTmzrdBguny2zFnuzIuPiOCdk4fM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1013200236260:android:0bbf7264408188768c86f1",
+        "android_client_info": {
+          "package_name": "com.plant.watering"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo3TxGTmzrdBguny2zFnuzIuPiOCdk4fM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1013200236260:android:0703e56416b5b91e8c86f1",
+        "android_client_info": {
+          "package_name": "com.reminder.notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo3TxGTmzrdBguny2zFnuzIuPiOCdk4fM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
